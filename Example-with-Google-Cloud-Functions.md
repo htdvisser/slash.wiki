@@ -91,7 +91,7 @@ import (
 )
 
 func init() {
-	router.Register("/ping", ping)
+	router.RegisterCommand("/ping", ping)
 }
 
 func ping(ctx context.Context, req slash.Request) interface{} {
